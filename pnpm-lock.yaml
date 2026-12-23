@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^2.0.3
-        version: 2.1.13(hono@5.0.3)
+        version: 2.1.13(hono@5.0.4)
       '@lit/context':
         specifier: ^1.1.6
         version: 1.1.6
@@ -205,7 +205,7 @@ importers:
         version: 10.2.1
       hono:
         specifier: ^5.0.0
-        version: 5.0.3
+        version: 5.0.4
       lit:
         specifier: ^3.3.3
         version: 3.3.3
@@ -1065,8 +1065,8 @@ packages:
     resolution: {integrity: sha512-kVCxPF3vQM/N0B1PmoqVUqgHP+EeVjmZSQn+1oCRPxd2P21P2F19lIgbR3HBosbB1PUhOAoctJnfEn2GbN2eZA==}
     engines: {node: '>=18'}
 
-  hono@5.0.3:
-    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+  hono@5.0.4:
+    resolution: {integrity: sha512-W/f29eDpgufXaNC7fciTRv5kWzK8clsJ5a6iK2qqqFA/z+t+Px7XkzV57TTwwOPLZEi2eCzYBEePyJ/vHQQ4nQ==}
     engines: {node: '>=22.12.0'}
 
   html-encoding-sniffer@7.0.0:
@@ -1829,9 +1829,9 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@hono/node-server@2.1.13(hono@5.0.3)':
+  '@hono/node-server@2.1.13(hono@5.0.4)':
     dependencies:
-      hono: 5.0.3
+      hono: 5.0.4
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
@@ -2197,7 +2197,7 @@ snapshots:
       '@sec-ant/readable-stream': 0.4.1
       is-stream: 4.0.1
 
-  hono@5.0.3: {}
+  hono@5.0.4: {}
 
   html-encoding-sniffer@7.0.0:
     dependencies:
